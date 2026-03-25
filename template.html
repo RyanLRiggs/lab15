@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flask Lab</title>
+    {{ bootstrap.load_css() }}
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center">My Favorite Acronym</h1>
+        <p class="text-center">{{ acronym }}</p>
+
+        <div class="text-center">
+            <img src="monkey.jpg" class="rounded w-50">
+        </div>
+    </div>
+
+    {{ bootstrap.load_js() }}
+</body>
+</html>
